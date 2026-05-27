@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Процессор Intel Core i7 - TechShop</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+    <link rel="stylesheet" href="../styles/products.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    <link rel="stylesheet" href="../styles/product-page.css">
+</head>
+<body>
+<!-- Header -->
+<header>
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">Tech<span>Shop</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="cart.html">Корзина <span class="cart-counter">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="container">
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <a href="index.html">Главная</a> &gt;
+        <a href="catalog.html">Каталог</a> &gt;
+        <a href="components.html">Комплектующие</a> &gt;
+        <span>Процессор Intel Core i7-13700K</span>
+    </div>
+
+    <!-- Детали товара -->
+    <div class="product-detail">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img src="../image/corei7.jpg" alt="Процессор Intel Core i7" id="mainProductImage">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1>Процессор Intel Core i7-13700K</h1>
+            <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="reviews">(28 отзывов)</span>
+            </div>
+
+            <div class="price">34 999 ₽</div>
+
+            <div class="short-description">
+                <p>Мощный процессор для игр и профессиональных задач. 16 ядер, 24 потока с частотой до 5.4 ГГц.</p>
+            </div>
+
+            <div class="product-actions">
+                <div class="quantity">
+                    <label for="quantity">Количество:</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                </div>
+                <button class="btn add-to-cart">Добавить в корзину</button>
+                <button class="btn btn-wishlist">В избранное</button>
+            </div>
+
+            <div class="product-features">
+                <h3>Характеристики:</h3>
+                <ul>
+                    <li><strong>Сокет:</strong> LGA 1700</li>
+                    <li><strong>Количество ядер:</strong> 16 (8P+8E)</li>
+                    <li><strong>Количество потоков:</strong> 24</li>
+                    <li><strong>Частота:</strong> 3.4-5.4 ГГц</li>
+                    <li><strong>Кэш L3:</strong> 30 МБ</li>
+                    <li><strong>Тепловыделение:</strong> 125 Вт</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Описание товара -->
+    <div class="product-description">
+        <h2>Описание товара</h2>
+        <p>Процессор Intel Core i7-13700K — это высокопроизводительный процессор 13-го поколения, созданный для геймеров и энтузиастов. Благодаря гибридной архитектуре Performance-cores и Efficient-cores процессор обеспечивает исключительную производительность в играх и многозадачности.</p>
+
+        <h3>Ключевые особенности:</h3>
+        <ul>
+            <li>Технология Intel Thread Director для оптимизации нагрузки</li>
+            <li>Поддержка памяти DDR5 и DDR4</li>
+            <li>Интегрированная графика Intel UHD Graphics 770</li>
+            <li>Технологии Intel Turbo Boost Max 3.0 и Thermal Velocity Boost</li>
+            <li>Поддержка PCIe 5.0 и 4.0</li>
+        </ul>
+    </div>
+
+    <!-- Отзывы -->
+    <div class="product-reviews">
+        <h2>Отзывы покупателей</h2>
+
+        <div class="review">
+            <div class="review-header">
+                <span class="review-author">Андрей Козлов</span>
+                <span class="review-date">20.10.2023</span>
+                <span class="review-rating">★★★★★</span>
+            </div>
+            <div class="review-content">
+                <p>Отличный процессор! В играх показывает себя великолепно, не греется с хорошим кулером. Рекомендую для игровых сборок.</p>
+            </div>
+        </div>
+
+        <div class="review">
+            <div class="review-header">
+                <span class="review-author">Сергей Иванов</span>
+                <span class="review-date">15.10.2023</span>
+                <span class="review-rating">★★★★☆</span>
+            </div>
+            <div class="review-content">
+                <p>Мощный проц для своей цены. В стриминге и играх одновременно работает стабильно. Потребляет немного больше энергии, но это ожидаемо.</p>
+            </div>
+        </div>
+
+        <button class="btn" id="addReview">Добавить отзыв</button>
+    </div>
+
+    <!-- Похожие товары -->
+    <div class="related-products">
+        <h2>Похожие товары</h2>
+        <div class="products">
+            <div class="product">
+                <img src="../image/motherboard.jpg" alt="Материнская плата">
+                <div class="product-info">
+                    <h3>Материнская плата ASUS ROG</h3>
+                    <div class="price">29 999 ₽</div>
+                    <a href="motherboard-product.html" class="btn">Подробнее</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="../image/ddr5.jpg" alt="Оперативная память">
+                <div class="product-info">
+                    <h3>Оперативная память Corsair</h3>
+                    <div class="price">15 999 ₽</div>
+                    <a href="ram-product.html" class="btn">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>О компании</h3>
+                <p>TechShop - интернет-магазин компьютерной техники с 2026 года. Мы предлагаем лучшие товары по выгодным ценам.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Категории</h3>
+                <a href="laptops.html">Ноутбуки</a>
+                <a href="computers.html">Компьютеры</a>
+                <a href="components.html">Комплектующие</a>
+                <a href="peripherals.html">Периферия</a>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p>📞 +7 (800) 123-45-67</p>
+                <p>✉️ info@techshop.ru</p>
+                <p>🏠 Москва, ул. Техническая, 42</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 TechShop - Все права защищены</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../scripts/auth.js"></script>
+<script src="../scripts/cart.js"></script>
+<script src="../scripts/header-update.js"></script>
+<script src="../scripts/profile.js"></script>
+<script>
+    function updateHeaderUser() {
+        const userData = localStorage.getItem('techshop_current_user');
+        const userNameSpan = document.getElementById('userNameShort');
+        const headerAvatar = document.getElementById('headerAvatar');
+        if (userData && userNameSpan) {
+            const user = JSON.parse(userData);
+            userNameSpan.textContent = user.name || user.email.split('@')[0];
+            const savedAvatar = localStorage.getItem(`user_avatar_${user.id}`);
+            if (savedAvatar && headerAvatar) headerAvatar.src = savedAvatar;
+        } else if (userNameSpan) {
+            userNameSpan.textContent = 'Войти';
+        }
+    }
+    updateHeaderUser();
+    window.addEventListener('storage', () => updateHeaderUser());
+
+    if (typeof initWishlistButtons === 'function') {
+        initWishlistButtons();
+    }
+</script>
+</body>
+</html>

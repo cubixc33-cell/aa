@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Магазин компьютерной техники</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+    <link rel="stylesheet" href="../styles/products.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html">Tech<span>Shop</span></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="admin.html" class="admin-link" style="display:none;">👑 Админка</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <a href="cart.html" class="cart-link">🛒 <span>Корзина</span> (<span id="cart-count">0</span>)</a>
+                <a href="profile.html" class="profile-link">
+                    <img src="../image/avatars/avatar1.jpg" alt="Avatar" class="header-avatar" id="headerAvatar">
+                    <span class="user-name-short" id="userNameShort">Войти</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="banner">
+    <div class="container">
+        <h1>Лучшая компьютерная техника по выгодным ценам</h1>
+        <p>Мы предлагаем широкий ассортимент компьютеров, ноутбуков, комплектующих и аксессуаров от ведущих мировых производителей</p>
+        <a href="catalog.html" class="btn">В каталог</a>
+    </div>
+</section>
+
+<main class="container">
+    <h2 class="section-title">Категории</h2>
+    <div class="categories">
+        <div class="category">
+            <a href="catalog.html?category=laptops" class="category-link">
+                <img src="../image/asus.jpg" alt="Ноутбуки">
+                <h3>Ноутбуки</h3>
+                <p>Широкий выбор ноутбуков для работы, учебы и игр</p>
+                <span class="btn category-btn">Перейти</span>
+            </a>
+        </div>
+        <div class="category">
+            <a href="catalog.html?category=computers" class="category-link">
+                <img src="../image/hyperpc.jpg" alt="Компьютеры">
+                <h3>Компьютеры</h3>
+                <p>Готовые сборки и системные блоки</p>
+                <span class="btn category-btn">Перейти</span>
+            </a>
+        </div>
+        <div class="category">
+            <a href="catalog.html?category=components" class="category-link">
+                <img src="../image/compl.jpg" alt="Комплектующие">
+                <h3>Комплектующие</h3>
+                <p>Процессоры, видеокарты, память и многое другое</p>
+                <span class="btn category-btn">Перейти</span>
+            </a>
+        </div>
+        <div class="category">
+            <a href="catalog.html?category=peripherals" class="category-link">
+                <img src="../image/head.jpg" alt="Периферия">
+                <h3>Периферия</h3>
+                <p>Мониторы, клавиатуры, мыши и аксессуары</p>
+                <span class="btn category-btn">Перейти</span>
+            </a>
+        </div>
+    </div>
+
+    <h2 class="section-title">Популярные товары</h2>
+    <div class="products-grid">
+        <!-- Товар 1 -->
+        <div class="product" data-product-id="1">
+            <a href="product.html?id=1" class="product-link">
+                <img src="../image/asus.jpg" alt="Игровой ноутбук ASUS ROG">
+                <div class="product-info">
+                    <h3>Игровой ноутбук ASUS ROG Strix G15</h3>
+                    <p>Intel Core i7-11800H, RTX 3060, 16GB RAM, 512GB SSD</p>
+                    <div class="price">89 999 ₽</div>
+                    <div class="stock-info in-stock">✅ В наличии</div>
+                </div>
+            </a>
+            <div class="product-buttons">
+                <a href="#" class="btn add-to-cart" data-id="1" data-name="Игровой ноутбук ASUS ROG Strix G15" data-price="89999" data-image="../image/asus.jpg">В корзину</a>
+                <button class="btn-wishlist" data-id="1" data-name="Игровой ноутбук ASUS ROG Strix G15" data-price="89999" data-image="../image/asus.jpg">🤍 В избранное</button>
+            </div>
+        </div>
+
+        <!-- Товар 2 -->
+        <div class="product" data-product-id="2">
+            <a href="product.html?id=2" class="product-link">
+                <img src="../image/hyperpc.jpg" alt="Игровой компьютер HYPERPC">
+                <div class="product-info">
+                    <h3>Игровой компьютер HYPERPC Gamer Pro</h3>
+                    <p>Intel Core i7, RTX 4070, 32GB DDR5, 1TB SSD</p>
+                    <div class="price">124 999 ₽</div>
+                    <div class="stock-info in-stock">✅ В наличии</div>
+                </div>
+            </a>
+            <div class="product-buttons">
+                <a href="#" class="btn add-to-cart" data-id="2" data-name="Игровой компьютер HYPERPC Gamer Pro" data-price="124999" data-image="../image/hyperpc.jpg">В корзину</a>
+                <button class="btn-wishlist" data-id="2" data-name="Игровой компьютер HYPERPC Gamer Pro" data-price="124999" data-image="../image/hyperpc.jpg">🤍 В избранное</button>
+            </div>
+        </div>
+
+        <!-- Товар 3 -->
+        <div class="product" data-product-id="3">
+            <a href="product.html?id=3" class="product-link">
+                <img src="../image/monitor.jpg" alt="Монитор Samsung Odyssey">
+                <div class="product-info">
+                    <h3>Монитор Samsung Odyssey G5</h3>
+                    <p>27" 2K 144Hz, 1ms, изогнутый 1000R, AMD FreeSync</p>
+                    <div class="price">34 999 ₽</div>
+                    <div class="stock-info in-stock">✅ В наличии</div>
+                </div>
+            </a>
+            <div class="product-buttons">
+                <a href="#" class="btn add-to-cart" data-id="3" data-name="Монитор Samsung Odyssey G5" data-price="34999" data-image="../image/monitor.jpg">В корзину</a>
+                <button class="btn-wishlist" data-id="3" data-name="Монитор Samsung Odyssey G5" data-price="34999" data-image="../image/monitor.jpg">🤍 В избранное</button>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-title">Почему выбирают нас</h2>
+    <div class="features">
+        <div class="feature">
+            <span style="font-size:40px;">🚚</span>
+            <h3>Быстрая доставка</h3>
+            <p>Доставка по всей России от 1 дня</p>
+        </div>
+        <div class="feature">
+            <span style="font-size:40px;">🔧</span>
+            <h3>Гарантия качества</h3>
+            <p>Гарантия на всю технику до 3 лет</p>
+        </div>
+        <div class="feature">
+            <span style="font-size:40px;">💯</span>
+            <h3>Оригинальная продукция</h3>
+            <p>Только оригинальная техника от производителей</p>
+        </div>
+        <div class="feature">
+            <span style="font-size:40px;">🛡️</span>
+            <h3>Техподдержка</h3>
+            <p>Круглосуточная поддержка клиентов</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TechShop</h3>
+                <p>Лучшая компьютерная техника с 2026 года</p>
+            </div>
+            <div class="footer-section">
+                <h4>Категории</h4>
+                <a href="catalog.html?category=laptops">Ноутбуки</a>
+                <a href="catalog.html?category=computers">Компьютеры</a>
+                <a href="catalog.html?category=components">Комплектующие</a>
+                <a href="catalog.html?category=peripherals">Периферия</a>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>📞 +7 (800) 123-45-67</p>
+                <p>✉️ info@techshop.ru</p>
+                <p>📍 Москва, ул. Техническая, 42</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 TechShop - Все права защищены</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../scripts/auth.js"></script>
+<script src="../scripts/cart.js"></script>
+<script src="../scripts/header-update.js"></script>
+<script src="../scripts/profile.js"></script>
+
+<script>
+    function updateHeaderUser() {
+        const userData = localStorage.getItem('techshop_current_user');
+        const userNameSpan = document.getElementById('userNameShort');
+        const headerAvatar = document.getElementById('headerAvatar');
+
+        if (userData && userNameSpan) {
+            const user = JSON.parse(userData);
+            userNameSpan.textContent = user.name || user.email.split('@')[0];
+            const savedAvatar = localStorage.getItem(`user_avatar_${user.id}`);
+            if (savedAvatar && headerAvatar) {
+                headerAvatar.src = savedAvatar;
+            }
+        } else if (userNameSpan) {
+            userNameSpan.textContent = 'Войти';
+            if (headerAvatar) {
+                headerAvatar.src = '../image/avatars/avatar1.jpg';
+            }
+        }
+    }
+
+    function initWishlistButtons() {
+        const userData = localStorage.getItem('techshop_current_user');
+        const wishlistButtons = document.querySelectorAll('.btn-wishlist');
+
+        wishlistButtons.forEach(btn => {
+            btn.removeEventListener('click', handleWishlistClick);
+            btn.addEventListener('click', handleWishlistClick);
+
+            if (userData) {
+                const user = JSON.parse(userData);
+                const wishlist = JSON.parse(localStorage.getItem(`wishlist_${user.id}`) || '[]');
+                const productId = parseInt(btn.dataset.id);
+                if (wishlist.find(item => item.id === productId)) {
+                    btn.classList.add('active');
+                    btn.innerHTML = '❤️ ';
+                } else {
+                    btn.classList.remove('active');
+                    btn.innerHTML = '🤍 ';
+                }
+            }
+        });
+    }
+
+    function handleWishlistClick(e) {
+        e.preventDefault();
+        const btn = e.currentTarget;
+        const id = parseInt(btn.dataset.id);
+        const name = btn.dataset.name;
+        const price = parseFloat(btn.dataset.price);
+        const image = btn.dataset.image;
+
+        const userData = localStorage.getItem('techshop_current_user');
+        if (!userData) {
+            if (confirm('Для добавления в избранное нужно войти. Перейти на страницу входа?')) {
+                window.location.href = 'login.html';
+            }
+            return;
+        }
+
+        const user = JSON.parse(userData);
+        let wishlist = JSON.parse(localStorage.getItem(`wishlist_${user.id}`) || '[]');
+        const exists = wishlist.find(item => item.id === id);
+
+        if (exists) {
+            wishlist = wishlist.filter(item => item.id !== id);
+            btn.classList.remove('active');
+            btn.innerHTML = '🤍 ';
+            showNotification('Товар удалён из избранного');
+        } else {
+            wishlist.push({ id, name, price, image });
+            btn.classList.add('active');
+            btn.innerHTML = '❤️ ';
+            showNotification('✓ Товар добавлен в избранное');
+        }
+        localStorage.setItem(`wishlist_${user.id}`, JSON.stringify(wishlist));
+    }
+
+    function showNotification(message) {
+        const notification = document.createElement('div');
+        notification.textContent = message;
+        notification.style.cssText = `
+            position: fixed; bottom: 20px; right: 20px;
+            background: #27ae60; color: white;
+            padding: 12px 24px; border-radius: 10px;
+            z-index: 1000; animation: slideInRight 0.3s ease;
+        `;
+        document.body.appendChild(notification);
+        setTimeout(() => notification.remove(), 2000);
+    }
+
+    updateHeaderUser();
+    window.addEventListener('storage', () => updateHeaderUser());
+
+    // Инициализация кнопок избранного после загрузки DOM
+    document.addEventListener('DOMContentLoaded', function() {
+        initWishlistButtons();
+
+        // Также инициализируем кнопки корзины
+        if (typeof cart !== 'undefined' && cart.initAddToCartButtons) {
+            cart.initAddToCartButtons();
+        }
+    });
+</script>
+</body>
+</html>

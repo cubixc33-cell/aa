@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровой компьютер HYPERPC - TechShop</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+    <link rel="stylesheet" href="../styles/products.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    <link rel="stylesheet" href="../styles/product-page.css">
+</head>
+<body>
+<!-- Header -->
+<header>
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">Tech<span>Shop</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="cart.html">Корзина <span class="cart-counter">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="container">
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <a href="index.html">Главная</a> &gt;
+        <a href="catalog.html">Каталог</a> &gt;
+        <a href="computers.html">Компьютеры</a> &gt;
+        <span>Игровой компьютер HYPERPC Gamer Pro</span>
+    </div>
+
+    <!-- Детали товара -->
+    <div class="product-detail">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img src="../image/hyperpc.jpg" alt="Игровой компьютер HYPERPC" id="mainProductImage">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1>Игровой компьютер HYPERPC Gamer Pro</h1>
+            <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="reviews">(25 отзывов)</span>
+            </div>
+
+            <div class="price">124 999 ₽</div>
+
+            <div class="short-description">
+                <p>Мощный игровой компьютер с процессором Intel Core i7 и видеокартой NVIDIA GeForce RTX 4070. Идеален для gaming в 4K и стриминга.</p>
+            </div>
+
+            <div class="product-actions">
+                <div class="quantity">
+                    <label for="quantity">Количество:</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                </div>
+                <button class="btn add-to-cart">Добавить в корзину</button>
+                <button class="btn btn-wishlist">В избранное</button>
+            </div>
+
+            <div class="product-features">
+                <h3>Характеристики:</h3>
+                <ul>
+                    <li><strong>Процессор:</strong> Intel Core i7</li>
+                    <li><strong>Видеокарта:</strong> NVIDIA GeForce RTX 4070</li>
+                    <li><strong>Оперативная память:</strong> 32 GB DDR5</li>
+                    <li><strong>Накопители:</strong> 1TB SSD + 2TB HDD</li>
+                    <li><strong>Охлаждение:</strong> Жидкостное охлаждение</li>
+                    <li><strong>Блок питания:</strong> 850W 80+ Gold</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Описание товара -->
+    <div class="product-description">
+        <h2>Описание товара</h2>
+        <p>Игровой компьютер HYPERPC Gamer Pro — это высокопроизводительная система, созданная для требовательных геймеров и контент-мейкеров. Благодаря мощной видеокарте RTX 4070 и процессору Intel Core i7 компьютер обеспечивает плавный геймплей в 4K разрешении.</p>
+
+        <h3>Ключевые особенности:</h3>
+        <ul>
+            <li>Мощная система жидкостного охлаждения</li>
+            <li>Подсветка RGB с синхронизацией</li>
+            <li>Быстрые накопители SSD для мгновенной загрузки</li>
+            <li>Качественный блок питания 850W</li>
+            <li>Порты: USB 3.2, HDMI, DisplayPort, USB-C</li>
+        </ul>
+    </div>
+
+    <!-- Отзывы -->
+    <div class="product-reviews">
+        <h2>Отзывы покупателей</h2>
+
+        <div class="review">
+            <div class="review-header">
+                <span class="review-author">Максим Орлов</span>
+                <span class="review-date">20.10.2023</span>
+                <span class="review-rating">★★★★★</span>
+            </div>
+            <div class="review-content">
+                <p>Отличный компьютер! Все игры на максималках идут без проблем. Сборка качественная, охлаждение работает тихо даже под нагрузкой.</p>
+            </div>
+        </div>
+
+        <div class="review">
+            <div class="review-header">
+                <span class="review-author">Анна Семенова</span>
+                <span class="review-date">15.10.2023</span>
+                <span class="review-rating">★★★★★</span>
+            </div>
+            <div class="review-content">
+                <p>Покупала для сына-геймера. Он в восторге! Компьютер мощный, дизайн красивый с подсветкой. Доставка быстрая, все работает отлично.</p>
+            </div>
+        </div>
+
+        <button class="btn" id="addReview">Добавить отзыв</button>
+    </div>
+
+    <!-- Похожие товары -->
+    <div class="related-products">
+        <h2>Похожие товары</h2>
+        <div class="products">
+            <div class="product">
+                <img src="../image/aegis.jpg" alt="Игровой компьютер MSI">
+                <div class="product-info">
+                    <h3>Игровой компьютер MSI Aegis</h3>
+                    <div class="price">149 999 ₽</div>
+                    <a href="msi-computer-product.html" class="btn">Подробнее</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="../image/station.jpg" alt="Рабочая станция">
+                <div class="product-info">
+                    <h3>Рабочая станция HP Z4</h3>
+                    <div class="price">289 999 ₽</div>
+                    <a href="hp-workstation-product.html" class="btn">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>О компании</h3>
+                <p>TechShop - интернет-магазин компьютерной техники с 2026года. Мы предлагаем лучшие товары по выгодным ценам.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Категории</h3>
+                <a href="laptops.html">Ноутбуки</a>
+                <a href="computers.html">Компьютеры</a>
+                <a href="monitors.html">Мониторы</a>
+                <a href="components.html">Комплектующие</a>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p>📞 +7 (800) 123-45-67</p>
+                <p>✉️ info@techshop.ru</p>
+                <p>🏠 Москва, ул. Техническая, 42</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 TechShop - Все права защищены</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../scripts/auth.js"></script>
+<script src="../scripts/cart.js"></script>
+<script src="../scripts/header-update.js"></script>
+<script src="../scripts/profile.js"></script>
+<script>
+    function updateHeaderUser() {
+        const userData = localStorage.getItem('techshop_current_user');
+        const userNameSpan = document.getElementById('userNameShort');
+        const headerAvatar = document.getElementById('headerAvatar');
+        if (userData && userNameSpan) {
+            const user = JSON.parse(userData);
+            userNameSpan.textContent = user.name || user.email.split('@')[0];
+            const savedAvatar = localStorage.getItem(`user_avatar_${user.id}`);
+            if (savedAvatar && headerAvatar) headerAvatar.src = savedAvatar;
+        } else if (userNameSpan) {
+            userNameSpan.textContent = 'Войти';
+        }
+    }
+    updateHeaderUser();
+    window.addEventListener('storage', () => updateHeaderUser());
+
+    if (typeof initWishlistButtons === 'function') {
+        initWishlistButtons();
+    }
+</script>
+</body>
+</html>
